@@ -33,19 +33,21 @@
       margin: 0 auto;
     }
 
+    /* Landscape: 3 columns in one row */
     .games-row {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: row;
+      flex-wrap: nowrap;
       justify-content: center;
       align-items: flex-start;
       gap: 24px;
       width: 100%;
-      max-width: 1040px;
+      max-width: 1600px;
       margin: 0 auto;
     }
 
     .game-card {
-      flex: 0 1 calc(50% - 12px);
+      flex: 1 1 0;
       min-width: 0;
       box-sizing: border-box;
       padding: 10px;
@@ -90,6 +92,7 @@
     .itch-wrap {
       width: 386px;
       height: 117px;
+      max-width: 100%;
       overflow: hidden;
       border-radius: 4px;
     }
@@ -138,6 +141,22 @@
 
     footer a {
       color: white;
+    }
+
+    /* Portrait: 2 columns on top, 3rd game centered underneath */
+    @media (orientation: portrait) {
+      .games-row {
+        flex-wrap: wrap;
+        max-width: 1040px;
+      }
+
+      .game-card {
+        flex: 0 1 calc(50% - 12px);
+      }
+
+      .logo-slot {
+        height: 200px;
+      }
     }
   </style>
 </head>
