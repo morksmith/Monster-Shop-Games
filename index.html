@@ -1,60 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<style>
-  .column 
-  {
-    float: left;
-    width: 45%;
-    padding: 10px;
-  }
-  
-  /* Clear floats after the columns */
-  .row:after
-  {
-    content: "";
-    display: table;
-    clear: both;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" type="image/x-icon" href="content/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Teko&display=swap" rel="stylesheet">
-  <title> Monster Shop Games </title>
+  <title>Monster Shop Games</title>
+  <style>
+    body {
+      background-color: #151122;
+      font-family: Arial, sans-serif;
+      color: white;
+      margin: 0;
+      padding: 16px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+    }
+
+    .banner {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .banner img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .games-row {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 24px;
+      width: 100%;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+
+    .game-card {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .game-logo {
+      max-width: 100%;
+      height: auto;
+      max-height: 300px;
+      object-fit: contain;
+    }
+
+    .store-button {
+      width: 256px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .itch-embed {
+      width: 100%;
+      max-width: 552px;
+      height: 167px;
+      border: 0;
+      display: block;
+    }
+
+    .socials {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .discord-button {
+      width: 320px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px auto;
+    }
+
+    .social-icons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .social-icons img {
+      width: 50px;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: auto;
+      padding-top: 32px;
+      text-align: left;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    /* Stack vertically in portrait mode or on narrow screens */
+    @media (orientation: portrait), (max-width: 900px) {
+      .games-row {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .game-card {
+        width: 100%;
+        max-width: 552px;
+      }
+    }
+  </style>
 </head>
-<body style="background-color:#151122;font-family:arial; color:white">
-<h1 style="text-align:center"><img src="content/Monster Shop Banner Large.png" alt="Monster Shop Logo" style="max-width:100%; class=centre;margin:0 auto;"></h1>
-  <div class="row">
-    <div class="column">
-      <h2 style="text-align:right"><img src="content/Pie in the Sky - Logo V9.png" alt="Pie in the Sky Logo" style="width:512px;height:384px; class=center"></h2>
-      <h2 style="text-align:right"><a href="https://store.steampowered.com/app/2941360/Pie_in_the_Sky/" target="_blank"> <img alt="Wishlist Pie in the Sky" src="content/Steam Button.png" style="width:256px; class=center";></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h2>
-      <h2 style="text-align:right"><a href="https://play.google.com/store/apps/details?id=com.MonsterShopGames.PieintheSky&pcampaignid=web_share" target="_blank"> <img alt="Play on Google Play" src="content/Google Play Button.png" style="width:256px; class=center";></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h2>
-      <iframe style="display: block; margin-left: auto; margin-right: 0;" frameborder="0" src="https://itch.io/embed/4300337" width="552" height="167">
+<body>
+  <h1 class="banner">
+    <img src="content/Monster Shop Banner Large.png" alt="Monster Shop Logo">
+  </h1>
+
+  <main class="games-row">
+    <!-- 1. Brick Breaker Beasts -->
+    <section class="game-card">
+      <img class="game-logo" src="content/Brick Breaker Beasts Logo" alt="Brick Breaker Beasts Logo">
+      <a href="https://store.steampowered.com/app/5834370/Brick_Breaker_Beasts/" target="_blank">
+        <img class="store-button" alt="Wishlist Brick Breaker Beasts" src="content/Steam Button.png">
+      </a>
+      <!-- Uncomment once live:
+      <a href="YOUR_GOOGLE_PLAY_LINK" target="_blank">
+        <img class="store-button" alt="Play on Google Play" src="content/Google Play Button.png">
+      </a>
+      <iframe class="itch-embed" src="https://itch.io/embed/YOUR_ITCH_ID">
+        <a href="https://monstershopgames.itch.io/brick-breaker-beasts">Brick Breaker Beasts by Monster Shop Games</a>
+      </iframe>
+      -->
+    </section>
+
+    <!-- 2. Pie in the Sky -->
+    <section class="game-card">
+      <img class="game-logo" src="content/Pie in the Sky - Logo V9.png" alt="Pie in the Sky Logo">
+      <a href="https://store.steampowered.com/app/2941360/Pie_in_the_Sky/" target="_blank">
+        <img class="store-button" alt="Wishlist Pie in the Sky" src="content/Steam Button.png">
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.MonsterShopGames.PieintheSky&pcampaignid=web_share" target="_blank">
+        <img class="store-button" alt="Play on Google Play" src="content/Google Play Button.png">
+      </a>
+      <iframe class="itch-embed" src="https://itch.io/embed/4300337">
         <a href="https://monstershopgames.itch.io/pie-in-the-sky">Pie in the Sky by Monster Shop Games</a>
       </iframe>
-    </div>
-    <div class="column">
-      <h2 style="text-align:center"><a href="https://dungeon-merchant.xsollasitebuilder.com/" target="_blank"><img src="DM Icon Large.png" alt="Dungeon Merchant Icon" style="width:300px;height:300px; class=center"></a></h2>
-      <h3 style="text-align:center">Dungeon Merchant</h3>
-      <h2 style="text-align:center"><a href="https://store.steampowered.com/app/2261940/Dungeon_Merchant/" target="_blank"> <img alt="Dungeon Merchant Steam" src="content/Steam Button.png" style="width:256px; class=center";></a></h2>
-      <h2 style="text-align:center"><a href="https://play.google.com/store/apps/details?id=com.MonsterShopGames.DungeonMerchantAndroid&pcampaignid=web_share" target="_blank"> <img alt="Play on Google Play" src="content/Google Play Button.png" style="width:256px; class=center";></a></h2>
-      <iframe style="display: block; margin-left: auto; margin-right: auto;" frameborder="0" src="https://itch.io/embed/2092513" width="552" height="167">
-        <a href=https://monstershopgames.itch.io/dungeon-merchant">Dungeon Merchant by Monster Shop Games</a>
+    </section>
+
+    <!-- 3. Dungeon Merchant -->
+    <section class="game-card">
+      <a href="https://dungeon-merchant.xsollasitebuilder.com/" target="_blank">
+        <img class="game-logo" src="DM Icon Large.png" alt="Dungeon Merchant Icon">
+      </a>
+      <h3>Dungeon Merchant</h3>
+      <a href="https://store.steampowered.com/app/2261940/Dungeon_Merchant/" target="_blank">
+        <img class="store-button" alt="Dungeon Merchant Steam" src="content/Steam Button.png">
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.MonsterShopGames.DungeonMerchantAndroid&pcampaignid=web_share" target="_blank">
+        <img class="store-button" alt="Play on Google Play" src="content/Google Play Button.png">
+      </a>
+      <iframe class="itch-embed" src="https://itch.io/embed/2092513">
+        <a href="https://monstershopgames.itch.io/dungeon-merchant">Dungeon Merchant by Monster Shop Games</a>
       </iframe>
+    </section>
+  </main>
+
+  <section class="socials">
+    <a href="https://discord.gg/6RtrSbD38v" target="_blank">
+      <img class="discord-button" alt="Discord" src="content/Discord Button.png">
+    </a>
+    <div class="social-icons">
+      <a href="https://twitter.com/MonsterShopAU" target="_blank"><img alt="Twitter" src="content/Twitter.png"></a>
+      <a href="https://www.facebook.com/profile.php?id=100087241701598" target="_blank"><img alt="Facebook" src="content/Facebook.png"></a>
+      <a href="https://www.instagram.com/monstershopgames/" target="_blank"><img alt="Instagram" src="content/Instagram.png"></a>
+      <a href="https://www.tiktok.com/@monstershopgames" target="_blank"><img alt="TikTok" src="content/TikTok.png"></a>
+      <a href="https://ko-fi.com/monstershopgames" target="_blank"><img alt="Ko-fi" src="content/ko-fi.256x256.png"></a>
+      <a href="https://www.youtube.com/@MonsterShopGames" target="_blank"><img alt="YouTube" src="content/YouTube.png"></a>
+      <a href="https://bsky.app/profile/monstershopgames.bsky.social" target="_blank"><img alt="Bluesky" src="content/Bluesky.png"></a>
     </div>
-  </div>
+  </section>
 
-<h2 style="text-align:center"><a href="https://discord.gg/6RtrSbD38v" target="_blank"> <img alt="discord" src="content/Discord Button.png" style="width:320px; class=center"></a></h2>
-<h6 style="text-align:center">
-<a href="https://twitter.com/MonsterShopAU" target="_blank"> <img alt="twitter" src="content/Twitter.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.facebook.com/profile.php?id=100087241701598" target="_blank"> <img alt="facebook" src="content/Facebook.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/monstershopgames/" target="_blank"> <img alt="instagram" src="content/Instagram.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.tiktok.com/@monstershopgames" target="_blank"> <img alt="tiktok" src="content/TikTok.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://ko-fi.com/monstershopgames" target="_blank"> <img alt="ko-fi" src="content/ko-fi.256x256.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.youtube.com/@MonsterShopGames" target="_blank"> <img alt="youtube" src="content/YouTube.png" style="width:50px; class=center"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://bsky.app/profile/monstershopgames.bsky.social" target="_blank"> <img alt="bluesk" src="content/Bluesky.png" style="width:50px; class=center"></a>
-</h6>
-
+  <footer>
+    <a href="mailto:contact@monstershopgames.com">contact@monstershopgames.com</a>
+  </footer>
 </body>
-<footer><a style="color:white" href="mailto:contact@monstershopgames.com"> contact@monstershopgames.com</a></footer>
-
-
+</html>
