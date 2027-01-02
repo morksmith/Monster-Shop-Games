@@ -1,9 +1,9 @@
-const cacheName = "Monster Shop Games-Brick Breaker-0.1.2";
+const cacheName = "Monster Shop Games-Brick Breaker Beasts-0.2.5";
 const contentToCache = [
-    "Build/Brick Breaker 0.1..2.loader.js",
-    "Build/Brick Breaker 0.1..2.framework.js",
-    "Build/Brick Breaker 0.1..2.data",
-    "Build/Brick Breaker 0.1..2.wasm",
+    "Build/Brick Breaker 0.2.5.loader.js",
+    "Build/Brick Breaker 0.2.5.framework.js",
+    "Build/Brick Breaker 0.2.5.data",
+    "Build/Brick Breaker 0.2.5.wasm",
     "TemplateData/style.css"
 
 ];
